@@ -1,0 +1,7 @@
+python-dotenv
+web3
+fastapi
+pydantic
+uvicorn
+cryptography
+pandas

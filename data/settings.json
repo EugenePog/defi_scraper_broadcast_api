@@ -1,0 +1,6 @@
+{
+  "yield_basis_api": {
+    "host": "0.0.0.0",
+    "port": 5102
+  }
+}
