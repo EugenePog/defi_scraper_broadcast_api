@@ -57,6 +57,8 @@ def yield_basis_calculate_available_space(token: str):
 
     data = yield_basis_get_last_token_value(data_file_path, token)
 
+    logger.info(f"data_file_path: {data_file_path}, data: {data}")
+
     available_space = (
         (100 - float(str(data['capacity']).replace("%", "")))
         * float(data['tvl']) / 100

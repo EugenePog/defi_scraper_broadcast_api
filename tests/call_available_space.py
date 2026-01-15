@@ -20,7 +20,8 @@ from cryptography.fernet import Fernet
 
 class PoolSpaceNotificator:
     def __init__(self):
-        self.api_base_url = f"http://localhost:{configuration.API_PORT_YIELD_BASIS}"
+        #self.api_base_url = f"http://localhost:{configuration.API_PORT_YIELD_BASIS}"
+        self.api_base_url = f"http://89.38.131.62:5102"
         self.api_key = os.getenv("DEPOSIT_API_KEY")
         self.api_secret = os.getenv("DEPOSIT_API_SECRET")
         self.encryption_key = os.getenv("DEPOSIT_ENCRYPTION_KEY")
